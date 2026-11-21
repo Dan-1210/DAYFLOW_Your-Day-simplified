@@ -1,0 +1,6 @@
+{
+  "name": "DAYFLOW — Your Day, Simplified",
+  "description": "AI-powered personal daily briefing assistant bringing Gmail, Google Calendar, and Google Drive into one unified, intelligent dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
